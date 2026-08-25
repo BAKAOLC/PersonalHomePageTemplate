@@ -1,0 +1,12 @@
+{
+  "id": "vue-tutorial",
+  "title": "Vue.js 开发教程",
+  "cover": "/assets/category/ritsukage-utsumabo/miscellaneous/QQ人小律影.png",
+  "categories": [
+    "tech",
+    "projects"
+  ],
+  "date": "2025-09-24",
+  "content": "# Vue.js 开发教程\n\n本教程将介绍如何使用 Vue.js 构建现代化的 Web 应用程序。\n\n## 环境准备\n\n首先需要安装 Node.js 和 npm...\n\n## 创建项目\n\n使用 Vue CLI 创建新项目：\n\n```bash\nnpm create vue@latest my-project\n```\n\n这将创建一个包含现代工具链的 Vue 项目。",
+  "allowComments": true
+}
